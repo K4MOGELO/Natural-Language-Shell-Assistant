@@ -1,0 +1,290 @@
+label,text
+mv,move test.txt to documents
+mv,move helloworld.py into scripts
+mv,move report.docx to reports
+mv,move logo.png to assets
+mv,move resume.pdf into jobapps
+mv,move photo.jpg to gallery
+mv,move backup.zip to usb
+mv,move draft.txt to notes
+mv,move list.csv into data
+mv,move main.java to code
+mv,move main.cpp and helper.cpp to src
+mv,move notes.docx and slides.pptx to school
+mv,move report1.pdf and report2.pdf into reports
+mv,move image1.jpg and image2.jpg to gallery
+mv,move test1.txt and test2.txt into test_folder
+mv,move resume1.doc and resume2.doc to backup
+mv,move planA.pdf and planB.pdf to archive
+mv,move day1.png and day2.png to pictures
+mv,move v1.js and v2.js to scripts
+mv,move doc1 and doc2 to shared_docs
+mv,move all pdfs to documents
+mv,move every image to gallery
+mv,move screenshots to pictures
+mv,move all .txt files to notes
+mv,move jpg files to images
+mv,move python scripts to code
+mv,move zipped files to backup
+mv,move csvs to spreadsheets
+mv,move videos to movies
+mv,move html files to web_assets
+mv,move the notes folder to school
+mv,move screenshots folder into pictures
+mv,move archive into old_files
+mv,move backups folder to usb
+mv,move test_project to projects
+mv,move reports_folder into documents
+mv,move school_work into academics
+mv,move music_folder to phone
+mv,move photos_album into gallery
+mv,move lab_data into research
+mv,move my stuff to backup
+mv,organize documents by moving old ones
+mv,shift files to where they belong
+mv,relocate everything unnecessary to archive
+mv,clean up by moving extra files
+mv,move unused items to trash
+mv,tidy the folder by moving clutter
+mv,move recent files to review
+mv,move important files to cloud
+mv,move everything unneeded to dump
+mv,move Downloads/test.txt to Documents
+mv,move ~/notes.txt into ~/Documents/Notes
+mv,move /home/user/file.txt to /mnt/usb
+mv,move ./build/output.log into logs
+mv,move C:/Users/Me/Desktop/file.txt to Documents
+mv,move ./temp/data.csv to backup
+mv,move /home/me/image.jpg into Pictures
+mv,move ~/Videos/movie.mp4 to media
+mv,move ~/Downloads/*.pdf to ~/Documents/PDFs
+mv,move Documents/old_notes to archive
+mv,move it to pictures
+mv,move them to downloads
+mv,send that to backup
+mv,move this to cloud
+mv,put it into notes
+mv,relocate those to trash
+mv,send it into archive
+mv,move these to recent
+mv,move that folder into school
+mv,place that in documents
+cp,copy test.txt to documents
+cp,copy helloworld.py into scripts
+cp,copy report.docx to reports
+cp,copy logo.png to assets
+cp,copy resume.pdf into jobapps
+cp,copy photo.jpg to gallery
+cp,copy backup.zip to usb
+cp,copy draft.txt to notes
+cp,copy list.csv into data
+cp,copy main.java to code
+cp,copy main.cpp and helper.cpp to src
+cp,copy notes.docx and slides.pptx to school
+cp,copy report1.pdf and report2.pdf into reports
+cp,copy image1.jpg and image2.jpg to gallery
+cp,copy test1.txt and test2.txt into test_folder
+cp,copy resume1.doc and resume2.doc to backup
+cp,copy planA.pdf and planB.pdf to archive
+cp,copy day1.png and day2.png to pictures
+cp,copy v1.js and v2.js to scripts
+cp,copy doc1 and doc2 to shared_docs
+cp,copy all pdfs to documents
+cp,copy every image to gallery
+cp,copy screenshots to pictures
+cp,copy all .txt files to notes
+cp,copy jpg files to images
+cp,copy python scripts to code
+cp,copy zipped files to backup
+cp,copy csvs to spreadsheets
+cp,copy videos to movies
+cp,copy html files to web_assets
+cp,copy the notes folder to school
+cp,copy screenshots folder into pictures
+cp,copy archive into old_files
+cp,copy backups folder to usb
+cp,copy test_project to projects
+cp,copy reports_folder into documents
+cp,copy school_work into academics
+cp,copy music_folder to phone
+cp,copy photos_album into gallery
+cp,copy lab_data into research
+cp,copy my stuff to backup
+cp,duplicate documents to archive
+cp,make a copy of files in cloud
+cp,copy everything unnecessary to temp
+cp,copy all backups to remote storage
+cp,clone this into my drive
+cp,save a copy in external disk
+cp,backup recent files to dropbox
+cp,copy important things to safe_folder
+cp,copy unwanted data to quarantine
+cp,copy Downloads/test.txt to Documents
+cp,copy ~/notes.txt into ~/Documents/Notes
+cp,copy /home/user/file.txt to /mnt/usb
+cp,copy ./build/output.log into logs
+cp,copy C:/Users/Me/Desktop/file.txt to Documents
+cp,copy ./temp/data.csv to backup
+cp,copy /home/me/image.jpg into Pictures
+cp,copy ~/Videos/movie.mp4 to media
+cp,copy ~/Downloads/*.pdf to ~/Documents/PDFs
+cp,copy Documents/old_notes to archive
+cp,copy it to pictures
+cp,copy them to downloads
+cp,send that to backup
+cp,copy this to cloud
+cp,put it into notes
+cp,replicate those to trash
+cp,send it into archive
+cp,copy these to recent
+cp,copy that folder into school
+cp,place that in documents
+rm,delete test.txt
+rm,remove helloworld.py
+rm,delete report.docx
+rm,remove logo.png
+rm,delete resume.pdf
+rm,erase photo.jpg
+rm,delete backup.zip
+rm,remove draft.txt
+rm,delete list.csv
+rm,remove main.java
+rm,delete main.cpp and helper.cpp
+rm,remove notes.docx and slides.pptx
+rm,delete report1.pdf and report2.pdf
+rm,remove image1.jpg and image2.jpg
+rm,delete test1.txt and test2.txt
+rm,erase resume1.doc and resume2.doc
+rm,remove planA.pdf and planB.pdf
+rm,delete day1.png and day2.png
+rm,remove v1.js and v2.js
+rm,delete doc1 and doc2
+rm,delete all pdfs
+rm,remove every image
+rm,delete all screenshots
+rm,remove all .txt files
+rm,delete jpg files
+rm,delete zipped files
+rm,remove python scripts
+rm,delete csvs
+rm,remove videos
+rm,delete html files
+rm,delete the notes folder
+rm,remove screenshots folder
+rm,delete archive
+rm,remove backups folder
+rm,delete test_project
+rm,remove reports_folder
+rm,delete school_work
+rm,remove music_folder
+rm,delete photos_album
+rm,remove lab_data
+rm,delete my stuff
+rm,clean up by removing extras
+rm,remove everything unnecessary
+rm,erase unused data
+rm,discard junk
+rm,wipe all clutter
+rm,delete unwanted items
+rm,remove recent trash
+rm,clear out the garbage
+rm,delete temporary files
+rm,delete Downloads/test.txt
+rm,remove ~/notes.txt
+rm,delete /home/user/file.txt
+rm,remove ./build/output.log
+rm,delete C:/Users/Me/Desktop/file.txt
+rm,remove ./temp/data.csv
+rm,delete /home/me/image.jpg
+rm,remove ~/Videos/movie.mp4
+rm,delete ~/Downloads/*.pdf
+rm,remove Documents/old_notes
+rm,delete it
+rm,remove them
+rm,get rid of that
+rm,erase this
+rm,delete those
+rm,wipe it out
+rm,discard that folder
+rm,remove these
+rm,delete what’s selected
+rm,remove everything you see
+cd,change directory to documents
+cd,cd into downloads
+cd,go to scripts folder
+cd,navigate to pictures
+cd,open the music folder
+cd,access school directory
+cd,switch to projects
+cd,go into notes
+cd,move to assignments
+cd,enter the backup folder
+cd,cd to documents and then to school
+cd,navigate to downloads and access music
+cd,switch to notes and then projects
+cd,open documents and pictures folders
+cd,go to videos and then photos
+cd,access work and archive directories
+cd,cd into temp and then trash
+cd,move into research and data
+cd,enter backup and old_files
+cd,switch between projects and scripts
+cd,navigate to the latest folder
+cd,goto to today's directory
+cd,switch to the previous folder
+cd,go to the new files location
+cd,move to the important folder
+cd,access hidden folder
+cd,cd into the archive
+cd,switch to the current project folder
+cd,navigate to downloads from here
+cd,goto recent directories
+cd,cd to my stuff
+cd,go to where my code is
+cd,navigate to where I keep images
+cd,move to the place with music
+cd,enter the location for backups
+cd,go into the folder with assignments
+cd,access the area with all downloads
+cd,switch to wherever the logs are
+cd,navigate to where projects live
+cd,enter the directory I used yesterday
+cd,cd ~/Documents
+cd,change directory to /home/user/projects
+cd,cd ./scripts
+cd,go to /mnt/usb
+cd,cd ~/Downloads
+cd,navigate to ./notes
+cd,enter /var/logs
+cd,move into ~/Work/Finals
+cd,switch to ~/Pictures/Screenshots
+cd,access /home/user/Desktop
+cd,cd there
+cd,go there
+cd,enter it
+cd,move into that folder
+cd,navigate to it
+cd,open that directory
+cd,go to that
+cd,access it
+cd,move there
+cd,switch into it
+cd,navigate to documents from here
+cd,change into scripts folder
+cd,cd back to root directory
+cd,go back to home
+cd,cd into project root
+cd,switch over to test environment
+cd,enter the main folder
+cd,go to resources directory
+cd,move into the active project
+cd,access final submissions,
+cd,go to downloads folder
+cd,go to reports folder
+mv,move startup_script to downloads
+mv,mv main.py to downloads
+cd,goto research
+cd,go to downloads
+cd,go to agent folde
+cd,goto downloads 
+cd,go to Downloads
